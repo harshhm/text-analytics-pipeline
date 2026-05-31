@@ -2,7 +2,7 @@
 
 A production-ready data pipeline and interactive web dashboard built to demonstrate classic Natural Language Processing (NLP) tokenization workflows alongside modern generative artificial intelligence frameworks.
 
-🔗 **Live Application URL:** [Paste your deployed Streamlit link here once hosted]
+
 
 ---
 
